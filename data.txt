@@ -1,0 +1,26 @@
+PROJECT INFORMATION KNOWLEDGE BASE: ORGAN-EASE PLATFORM
+
+
+About OrganEase:
+OrganEase is a full-stack medical-tech web application built using the MERN stack (MongoDB, Express.js, React.js, and Node.js). The main purpose of this platform is to bridge the gap between organ donors and recipients safely and securely.
+
+Authentication & Security:
+The platform implements rigid user privacy protocols. It uses JSON Web Tokens (JWT) for secure user authentication and route protection. Passwords are encrypted using bcrypt before being saved to the MongoDB database.
+
+Architecture and Styling:
+The frontend UI is built with React.js, styled using modern Tailwind CSS, and uses components from Shadcn UI for a professional, clean dashboard layout. Framer Motion is integrated to provide smooth, premium layout transitions and micro-interactions.
+
+
+
+
+PROJECT INFORMATION KNOWLEDGE BASE: FOOD WASTE MANAGEMENT PLATFORM
+
+
+Overview:
+This platform is a comprehensive full-stack ecosystem designed to reduce food waste by connecting food donors (like restaurants, weddings, and hotels) with nearby NGOs and volunteers.
+
+Payment Integration:
+The application features full payment gateway integration using Razorpay. Users can safely make financial donations directly to registered NGOs to support disaster relief operations and food delivery logistics.
+
+Disaster Relief Tagging:
+The system includes a smart real-time tagging mechanism. During emergencies or natural disasters, specific geographic areas can be tagged as "High Priority", automatically alerting nearby food donors and volunteers to reroute supplies instantly.
